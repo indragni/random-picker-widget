@@ -1,0 +1,23 @@
+{
+  "name": "@indragni/random-picker-widget",
+  "version": "1.0.0",
+  "description": "Draw a random entry from a list with one choice per line.",
+  "type": "module",
+  "exports": "./widget.js",
+  "files": [
+    "widget.js"
+  ],
+  "sideEffects": true,
+  "license": "MIT",
+  "homepage": "https://randompickeronline.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indragni/random-picker-widget.git"
+  },
+  "keywords": [
+    "web-component",
+    "widget",
+    "random-picker",
+    "randomizer"
+  ]
+}
