@@ -17,12 +17,16 @@ export class RandomPickerWidget extends HTMLElement {
         textarea { width: 100%; box-sizing: border-box; padding: .5rem; margin: .5rem 0; font: inherit; resize: vertical; }
         button { padding: .6rem 1rem; background: #365ebd; color: white; border: 0; border-radius: .4rem; font: inherit; }
         output { margin-block-start: 1rem; font-weight: 700; overflow-wrap: anywhere; }
+        .credit { margin-top: .5rem; color: #514968; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+        .credit a { color: inherit; text-decoration: underline; }
+        :host([no-credit]) .credit { display: none; }
       </style>
       <section aria-label="Random Picker">
         <label for="entries">Choices, one per line</label>
         <textarea id="entries" rows="6"></textarea>
         <button type="button">Pick one</button>
         <output aria-live="polite"></output>
+        <div class="credit">Free tool by <a href="https://randompickeronline.com/">randompickeronline.com</a></div>
       </section>`;
     const entries = this.shadowRoot.querySelector('textarea');
     const result = this.shadowRoot.querySelector('output');
